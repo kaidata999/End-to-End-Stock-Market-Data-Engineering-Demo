@@ -1,0 +1,21 @@
+# secrets
+.env
+*.env
+!.env.example
+profiles.yml
+
+# python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# logs and build output
+logs/
+infra/logs/
+target/
+dbt_packages/
+
+# editor / OS
+.vscode/
+.DS_Store

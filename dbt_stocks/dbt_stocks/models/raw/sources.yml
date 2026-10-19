@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: raw
+    database: stocks_streaming
+    schema: raw
+    tables:
+    - name: stocks_quotes_raw
